@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.25)  8 DEC 2026 14:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.25)  9 DEC 2026 09:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -330,69 +330,69 @@ Underfull \hbox (badness 10000) in paragraph at lines 337--384
 
  []
 
-[7] [8] [9] [10]
-Overfull \hbox (10.58022pt too wide) in paragraph at lines 564--568
+[7] [8] [9] [10] [11]
+Overfull \hbox (10.58022pt too wide) in paragraph at lines 599--603
 []\OT1/cmr/m/n/12 J. Links, A. Fo-er-ster 2001, \OT1/cmr/m/it/12 Trans-fer ma-t
 rix eigen-val-ues of the mul-ti-para-met-ric anisotropic
  []
 
-[11]
-Overfull \hbox (5.58441pt too wide) in paragraph at lines 652--656
+[12] [13]
+Overfull \hbox (5.58441pt too wide) in paragraph at lines 687--691
 []\OT1/cmr/m/n/12 A.P. Tonel, J. Links, A. Fo-er-ster 2005, \OT1/cmr/m/it/12 Qu
 an-tum dy-nam-ics of a model for two Josephson-
  []
 
-[12]
-Overfull \hbox (0.56087pt too wide) in paragraph at lines 735--738
+[14]
+Overfull \hbox (0.56087pt too wide) in paragraph at lines 770--775
 []\OT1/cmr/m/n/12 P.S. Isaac, W.P. Joyce, J. Links 2007, \OT1/cmr/m/it/12 An al
 -ge-braic ap-proach to sym-met-ric pre-monoidal
  []
 
 
-Overfull \hbox (11.23013pt too wide) in paragraph at lines 755--758
+Overfull \hbox (11.23013pt too wide) in paragraph at lines 790--795
 []\OT1/cmr/m/n/12 C. Dun-ning, K.E. Hi-b-berd, J. Links 2008, \OT1/cmr/m/it/12 
 Some spec-tral equiv-a-lences be-tween Schr^^?odinger
  []
 
-[13] [14]
-Overfull \hbox (0.46927pt too wide) in paragraph at lines 922--926
+[15] [16] [17]
+Overfull \hbox (0.46927pt too wide) in paragraph at lines 952--958
 []\OT1/cmr/m/n/12 J. Links, Y. Shen 2018, \OT1/cmr/m/it/12 Ex-act ground-state 
 cor-re-la-tion func-tions of an atomic-molecular
  []
 
-[15]
-Overfull \hbox (20.59355pt too wide) in paragraph at lines 964--967
+[18]
+Overfull \hbox (20.59355pt too wide) in paragraph at lines 989--992
 \OT1/cmr/m/it/12 cen-tral spin model\OT1/cmr/m/n/12 , Phys. Rev. B \OT1/cmr/bx/
 n/12 101 \OT1/cmr/m/n/12 ar-ti-cle no. 155145. doi:[][]10.1103/physrevb.101.155
 145[][] 
  []
 
-[16]
-Underfull \hbox (badness 10000) in paragraph at lines 1056--1057
+[19]
+Underfull \hbox (badness 10000) in paragraph at lines 1081--1082
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1066--1067
+Underfull \hbox (badness 10000) in paragraph at lines 1092--1093
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1084--1085
+Underfull \hbox (badness 10000) in paragraph at lines 1110--1111
 
  []
 
-[17]
-Underfull \hbox (badness 10000) in paragraph at lines 1104--1105
+[20]
+Underfull \hbox (badness 10000) in paragraph at lines 1130--1131
 
  []
 
-[18] [19]
-Underfull \hbox (badness 10000) in paragraph at lines 1220--1221
+[21]
+Underfull \hbox (badness 10000) in paragraph at lines 1246--1247
 
  []
 
-[20] (links_cv.aux)
+[22] [23] (links_cv.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -401,13 +401,13 @@ Package rerunfilecheck Info: File `links_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8761 strings out of 467866
- 134598 string characters out of 5428383
+ 8764 strings out of 467866
+ 134619 string characters out of 5428383
  555193 words of memory out of 5000000
  37388 multiletter control sequences out of 15000+600000
  631565 words of font info for 53 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,5n,79p,742b,696s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,5n,79p,742b,698s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\uqjlinks\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\t
 crm1200.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><
 C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Program F
@@ -417,9 +417,9 @@ blic/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/
 cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pf
 b><C:/Users/uqjlinks/AppData/Roaming/MiKTeX/fonts/type1/public/eurosym/feymr10.
 pfb>
-Output written on links_cv.pdf (20 pages, 252230 bytes).
+Output written on links_cv.pdf (23 pages, 281493 bytes).
 PDF statistics:
- 377 PDF objects out of 1000 (max. 8388607)
- 196 named destinations out of 1000 (max. 500000)
+ 517 PDF objects out of 1000 (max. 8388607)
+ 199 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
