@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.25)  11 DEC 2026 04:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.25)  23 DEC 2026 07:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -371,17 +371,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 1102--1103
  []
 
 [20]
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
+Underfull \hbox (badness 10000) in paragraph at lines 1130--1131
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1140--1141
+Underfull \hbox (badness 10000) in paragraph at lines 1150--1151
 
  []
 
 [21] [22]
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1259
+Underfull \hbox (badness 10000) in paragraph at lines 1268--1269
 
  []
 
@@ -394,8 +394,8 @@ Package rerunfilecheck Info: File `links_cv.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8765 strings out of 467866
- 134627 string characters out of 5428383
+ 8767 strings out of 467866
+ 134643 string characters out of 5428383
  555193 words of memory out of 5000000
  37388 multiletter control sequences out of 15000+600000
  631565 words of font info for 53 fonts, out of 8000000 for 9000
@@ -410,9 +410,9 @@ blic/amsfonts/cm/cmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/
 cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pf
 b><C:/Users/uqjlinks/AppData/Roaming/MiKTeX/fonts/type1/public/eurosym/feymr10.
 pfb>
-Output written on links_cv.pdf (23 pages, 292708 bytes).
+Output written on links_cv.pdf (23 pages, 293319 bytes).
 PDF statistics:
- 529 PDF objects out of 1000 (max. 8388607)
- 200 named destinations out of 1000 (max. 500000)
+ 531 PDF objects out of 1000 (max. 8388607)
+ 202 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 
